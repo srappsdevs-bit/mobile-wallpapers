@@ -49,11 +49,12 @@ Sourced from [wallpapercg.com/category/phone](https://wallpapercg.com/category/p
 | Vivo | 80 | [`wallpapers/vivo/`](wallpapers/vivo/) |
 
 #### B. Mobile & Tablet Brands (`wallpapers/brands/<brand>/`)
-Sourced from [phwalls.com/en](https://phwalls.com/en) across **35 mobile/tablet brands** (**8,512** stock wallpapers, desktop/Windows/laptop wallpapers excluded):
+Sourced from [phwalls.com/en](https://phwalls.com/en) and [applewalls.com/en/iphone-wallpapers](https://applewalls.com/en/iphone-wallpapers) across **36 mobile/tablet brands** (**8,835** stock wallpapers, desktop/Windows/laptop/Mac wallpapers excluded):
 
 | Brand | Count | Folder |
 | --- | ---: | --- |
 | Android | 119 | [`wallpapers/brands/android/`](wallpapers/brands/android/) |
+| Apple iPhone | 323 | [`wallpapers/brands/apple-iphone/`](wallpapers/brands/apple-iphone/) |
 | Asus ROG Phone | 146 | [`wallpapers/brands/asus-rog-phone/`](wallpapers/brands/asus-rog-phone/) |
 | Black Shark | 105 | [`wallpapers/brands/black-shark/`](wallpapers/brands/black-shark/) |
 | Fairphone | 22 | [`wallpapers/brands/fairphone/`](wallpapers/brands/fairphone/) |
