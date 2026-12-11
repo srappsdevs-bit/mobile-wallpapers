@@ -31,6 +31,8 @@ Sourced from [phwalls.com/en/live-wallpapers](https://phwalls.com/en/live-wallpa
 ---
 
 ### 2. Wallpapers (`wallpapers/`)
+
+#### A. Phone & Tablet Categories (`wallpapers/<category>/`)
 Sourced from [wallpapercg.com/category/phone](https://wallpapercg.com/category/phone) across **10 phone/tablet collections** (**551** portrait/tablet static wallpapers, filtered to `height >= width`):
 
 | Category | Count | Folder |
@@ -45,3 +47,44 @@ Sourced from [wallpapercg.com/category/phone](https://wallpapercg.com/category/p
 | Smartphone | 80 | [`wallpapers/smartphone/`](wallpapers/smartphone/) |
 | Thanksgiving Phone | 22 | [`wallpapers/thanksgiving-phone/`](wallpapers/thanksgiving-phone/) |
 | Vivo | 80 | [`wallpapers/vivo/`](wallpapers/vivo/) |
+
+#### B. Mobile & Tablet Brands (`wallpapers/brands/<brand>/`)
+Sourced from [phwalls.com/en](https://phwalls.com/en) across **35 mobile/tablet brands** (**8,512** stock wallpapers, desktop/Windows/laptop wallpapers excluded):
+
+| Brand | Count | Folder |
+| --- | ---: | --- |
+| Android | 119 | [`wallpapers/brands/android/`](wallpapers/brands/android/) |
+| Asus ROG Phone | 146 | [`wallpapers/brands/asus-rog-phone/`](wallpapers/brands/asus-rog-phone/) |
+| Black Shark | 105 | [`wallpapers/brands/black-shark/`](wallpapers/brands/black-shark/) |
+| Fairphone | 22 | [`wallpapers/brands/fairphone/`](wallpapers/brands/fairphone/) |
+| Google | 440 | [`wallpapers/brands/google/`](wallpapers/brands/google/) |
+| Google Pixel | 388 | [`wallpapers/brands/google-pixel/`](wallpapers/brands/google-pixel/) |
+| HMD | 20 | [`wallpapers/brands/hmd/`](wallpapers/brands/hmd/) |
+| Honor | 550 | [`wallpapers/brands/honor/`](wallpapers/brands/honor/) |
+| HTC | 99 | [`wallpapers/brands/htc/`](wallpapers/brands/htc/) |
+| Huawei | 632 | [`wallpapers/brands/huawei/`](wallpapers/brands/huawei/) |
+| iQOO | 326 | [`wallpapers/brands/iqoo/`](wallpapers/brands/iqoo/) |
+| Lava | 152 | [`wallpapers/brands/lava/`](wallpapers/brands/lava/) |
+| Lenovo | 154 | [`wallpapers/brands/lenovo/`](wallpapers/brands/lenovo/) |
+| LG | 301 | [`wallpapers/brands/lg/`](wallpapers/brands/lg/) |
+| Meizu | 158 | [`wallpapers/brands/meizu/`](wallpapers/brands/meizu/) |
+| Micromax | 65 | [`wallpapers/brands/micromax/`](wallpapers/brands/micromax/) |
+| Motorola | 366 | [`wallpapers/brands/motorola/`](wallpapers/brands/motorola/) |
+| Nio | 18 | [`wallpapers/brands/nio/`](wallpapers/brands/nio/) |
+| Nokia | 191 | [`wallpapers/brands/nokia/`](wallpapers/brands/nokia/) |
+| Nothing | 78 | [`wallpapers/brands/nothing/`](wallpapers/brands/nothing/) |
+| Nubia | 206 | [`wallpapers/brands/nubia/`](wallpapers/brands/nubia/) |
+| OnePlus | 229 | [`wallpapers/brands/oneplus/`](wallpapers/brands/oneplus/) |
+| OPPO | 404 | [`wallpapers/brands/oppo/`](wallpapers/brands/oppo/) |
+| POCO | 57 | [`wallpapers/brands/poco/`](wallpapers/brands/poco/) |
+| Realme | 418 | [`wallpapers/brands/realme/`](wallpapers/brands/realme/) |
+| RedMagic | 234 | [`wallpapers/brands/redmagic/`](wallpapers/brands/redmagic/) |
+| Redmi | 272 | [`wallpapers/brands/redmi/`](wallpapers/brands/redmi/) |
+| Samsung | 1,285 | [`wallpapers/brands/samsung/`](wallpapers/brands/samsung/) |
+| Sharp | 58 | [`wallpapers/brands/sharp/`](wallpapers/brands/sharp/) |
+| Smartisan | 340 | [`wallpapers/brands/smartisan/`](wallpapers/brands/smartisan/) |
+| Sony | 251 | [`wallpapers/brands/sony/`](wallpapers/brands/sony/) |
+| Transsion Infinix | 208 | [`wallpapers/brands/transsion-infinix/`](wallpapers/brands/transsion-infinix/) |
+| Transsion Tecno | 109 | [`wallpapers/brands/transsion-tecno/`](wallpapers/brands/transsion-tecno/) |
+| Vivo | 10 | [`wallpapers/brands/vivo/`](wallpapers/brands/vivo/) |
+| ZTE | 101 | [`wallpapers/brands/zte/`](wallpapers/brands/zte/) |
